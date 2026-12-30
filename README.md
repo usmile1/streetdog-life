@@ -139,7 +139,7 @@ the site is unbuilt Jekyll sources.
 | Setting | Value |
 |---|---|
 | Production branch | `main` |
-| Build command | `jekyll build` |
+| Build command | `bundle exec jekyll build` |
 | Build output directory | `_site` |
 
 `functions/` is still read from the **repo root**, not from `_site` — Pages compiles Functions
